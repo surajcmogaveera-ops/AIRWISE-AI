@@ -1,0 +1,44 @@
+{
+  "ingestionStatus": {
+    "open_meteo_air_quality": {
+      "source": "Open-Meteo CAMS Air Quality",
+      "lastAttemptAt": "2026-11-27T20:33:56.478Z",
+      "lastSuccessAt": "2026-11-27T20:33:56.478Z",
+      "latestStatus": "success",
+      "latestError": null,
+      "recordsPersisted": 1368
+    },
+    "open_meteo_weather": {
+      "source": "Open-Meteo Model Weather",
+      "lastAttemptAt": "2026-11-27T20:33:55.133Z",
+      "lastSuccessAt": "2026-11-27T20:33:55.133Z",
+      "latestStatus": "success",
+      "latestError": null,
+      "recordsPersisted": 1
+    },
+    "iot_ingestion": {
+      "source": "ESP32 Sensor Ingestion",
+      "lastAttemptAt": null,
+      "lastSuccessAt": null,
+      "latestStatus": "never_run",
+      "latestError": null,
+      "recordsPersisted": 0
+    }
+  },
+  "weatherHistory": {
+    "blr-btm-layout": [
+      {
+        "timestamp": "2026-11-28T02:00:00+05:30",
+        "temperatureC": 20.1,
+        "relativeHumidityPct": 96,
+        "windSpeedKmh": 11.2,
+        "windDirectionDeg": 90,
+        "precipitationMm": 0,
+        "surfacePressureHpa": 916.2,
+        "retrievedAt": "2026-11-27T20:33:55.132Z"
+      }
+    ]
+  },
+  "iotDevices": [],
+  "iotReadings": []
+}

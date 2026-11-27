@@ -1,0 +1,6 @@
+{
+  "name": "AIRWISE AI",
+  "description": "Environmental intelligence platform for Bengaluru air quality, CPCB AQI analytics, Open-Meteo weather context, walk-forward ML forecasting, Three.js 3D atmospheric twin, pollution-aware route comparison, and indoor ESP32 IoT telemetry.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
